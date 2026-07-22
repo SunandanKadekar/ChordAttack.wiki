@@ -5,7 +5,8 @@ A cross-platform guitar chord reference app (Windows desktop, Android, and web) 
 ## Wiki contents
 
 - [[Project Vision and Requirements]] — what we're building, why, and the v1 scope
-- [[AI Team Structure]] — how AI teammates are used to help build and run this project
+- [[AI Team Structure]] — how AI teammates are used to help build and run this project, and why it's structured this way
+- [[Team and Processes]] — quick-reference org chart and a living list of standing team processes, for anyone (human or AI) joining the team
 
 ## Where to look for other things
 
