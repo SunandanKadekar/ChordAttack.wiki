@@ -26,7 +26,7 @@ founder's review.
 |---|---|---|
 | **Founder** | Sunandan Kadekar | Owns every decision — scope, priorities, anything external or risky. Approves all work. |
 | **Main Assistant** | Claude Code | Day-to-day collaborator — executes directly, or delegates to a specialist and carries out whatever gets approved. |
-| **PM Agent** | `pm` subagent (`.claude/agents/pm.md`) | Requirements discovery, project planning, status reporting, backlog prioritization, feature specs. Drafts for approval; has narrow, attributable GitHub write access of its own. |
+| **PM Agent** | `pm` subagent (`.claude/agents/pm.md`) | Requirements discovery, project planning, status reporting, backlog prioritization, feature specs, and keeping this page current. Drafts for approval; has narrow, attributable GitHub and wiki write access of its own. |
 
 ## Processes
 
@@ -41,3 +41,4 @@ treat it as living documentation, not a one-time writeup.
 | **Approval chain** | Subagents produce drafts and recommendations, not real-world actions, by default. The founder reviews and approves. The assistant (or an agent explicitly authorized for one narrow action) carries out what's approved. | [[AI Team Structure]] |
 | **PM agent's own GitHub identity** | Issue creation, edits, labels, and comments are performed by the PM agent's own bot account (`pm-agent-chordattack`), never the founder's or assistant's personal GitHub login — so ticket actions stay individually attributable. | [[AI Team Structure]], `scripts/pm-agent-gh.sh` |
 | **Weekly status report** | Every Friday, an automated cloud routine generates a founder-facing status report — covering both team-building and product-building progress — and drafts it as a Gmail email for the founder to review and send. | claude.ai/code/routines (account-level, not git-backed — see [[AI Team Structure]]) |
+| **Team & process documentation upkeep** | Whenever a new team process is established, or an existing one changes, this page gets reviewed and updated (org chart, roles, and/or processes table) automatically, without needing to be asked — the PM agent does the review and commits the edit under its own bot identity. If nothing actually changed, it's a no-op rather than a forced edit. | `.claude/skills/update-team-processes/SKILL.md`, `.claude/agents/pm.md` (Job 6), `scripts/pm-agent-wiki.sh` |
